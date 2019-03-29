@@ -12,5 +12,10 @@ He showed us how to create the cards, and how to manage them.
 
 He showed us the layout and functionality of [GitKraken](https://www.gitkraken.com). 
 
+Julian asked if we wanted to cover WebPack, or make it a separate session. 
+At this time we are going to make it a separate session. 
+Julian does have some project files already set up for this also.
+
+ 
 
 
