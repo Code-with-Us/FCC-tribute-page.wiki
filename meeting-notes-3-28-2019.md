@@ -14,7 +14,7 @@ He showed us the layout and functionality of [GitKraken](https://www.gitkraken.c
 
 Julian asked if we wanted to cover WebPack, or make it a separate session. 
 At this time we are going to make it a separate session. 
-Julian does have some project files already set up for this also.
+@Julian does have some project files already set up for this also.
 
 Next meetup we will be starting to work on our project theme , and creating the mockup/wireframe. 
 If you have been working on your tribute page, please bring any questions or issues that you have to the meeting. 
